@@ -11,15 +11,15 @@
   },
   "dependencies": {
     "@arbiter/shared": "workspace:*",
-    "next": "^16.4.6",
-    "react": "^19.1.1",
-    "react-dom": "^19.1.1",
+    "next": "^16.5.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "socket.io-client": "^4.8.4",
     "zod": "^4.6.7"
   },
   "devDependencies": {
     "@types/node": "^22.20.4",
-    "@types/react": "^19.1.14",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.1.9"
   },
   "volta": {
