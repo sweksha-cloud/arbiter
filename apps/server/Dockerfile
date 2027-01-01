@@ -16,6 +16,8 @@ RUN pnpm --filter @arbiter/shared build && pnpm --filter @arbiter/server build
 RUN pnpm --filter @arbiter/server deploy --prod --legacy /out
 
 FROM node:22-alpine
+# Security fixes the base image doesn't have yet (the Trivy scan fails without them).
+RUN apk upgrade --no-cache
 ENV NODE_ENV=production
 WORKDIR /app
 COPY --from=build /out/package.json ./
